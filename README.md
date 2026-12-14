@@ -35,7 +35,11 @@ A crowned roller profile was introduced during testing to resolve lateral belt d
 
 The arm incorporates four MG90S servo-actuated mechanisms: base, shoulder, elbow, and gripper.
 
-Custom-designed components include:
+The robotic arm's mechanical design was based on the following open-source model, adapted for integration into our sorting system:
+
+**Reference:** [Robotic Arm with a Base for Components – Printables](https://www.printables.com/model/1596575-robotic-arm-with-a-base-for-components)
+
+The mechanical assembly includes:
 
 - Fixed base and rotating turret.
 - Arm links and servo mounting structures.
@@ -44,6 +48,8 @@ Custom-designed components include:
 - Electronics enclosures.
 
 The geared gripper uses a single servo to open and close both fingers symmetrically.
+
+The referenced model served as the basis for the robotic arm only. The conveyor design, computer vision algorithms, control software, electronics integration, and overall system synchronization were developed as part of our project.
 
 ---
 
