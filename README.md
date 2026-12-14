@@ -16,6 +16,12 @@ The system was designed, manufactured, programmed, and experimentally tested as 
 
 ---
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gabrielmouannes/gabrielmouannes/main/robotic-sorting-demo.gif" width="650" alt="Robotic Sorting Demonstration">
+</p>
+
+
 ## ⚙️ Mechanical Design
 
 All custom mechanical components were designed in **SolidWorks and 3D-printed in PLA**.
